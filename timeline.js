@@ -1,17 +1,31 @@
 const entries = [
   { date: "2021", type: "Sport", title: "Began captaining teams",
     text: "Captained Flanders Rugby and Brussels GAA, and vice-captained Touch Belgium.",
-    image: "images/rugby.jpg", alt: "Two players in Belgium shirts celebrating on the pitch" },
+    image: "images/captain.jpg", alt: "Young rugby players in striped shirts on a pitch, one pointing" },
+  { date: "2021", type: "Work", title: "First side hustle",
+    text: "My first side hustle: sunglasses.",
+    image: "images/side-hustle.jpg", alt: "Rows of mirrored sunglasses laid out on a dark surface" },
   { date: "2022", type: "Sport", title: "Belgium, junior level",
-    text: "Represented Belgium at junior level." },
+    text: "Represented Belgium at junior level.",
+    image: "images/rugby.jpg", alt: "Two players in Belgium shirts celebrating on the pitch" },
   { date: "June 2023", type: "Work", title: "European Committee of the Regions",
     text: "Work experience at the European Committee of the Regions." },
+  { date: "July 2023", type: "Work", title: "Europe Hospitals",
+    text: "Europe Hospitals, Brussels.",
+    image: "images/hospital.jpg", tall: true, alt: "Beau Rowland in a surgical gown, cap, mask, gloves and shoe covers" },
+  { date: "April 2024", type: "Work", title: "Started making content",
+    text: "Started making content for social media." },
+  { date: "July 2024", type: "Work", title: "Over 1 million views",
+    text: "Passed 1 million views and 5,000 followers across all platforms." },
   { date: "September 2025", type: "Engineering", title: "Trinity College Dublin",
     text: "Started engineering at Trinity College Dublin." },
   { date: "September 2025", type: "Finance", title: "Trinity Student Managed Fund",
     text: "Joined the Trinity Student Managed Fund as a junior analyst in Basic Materials." },
   { date: "September 2025", type: "Work", title: "Trinity Ents Committee",
     text: "Elected First Year Representative on the Trinity Ents Committee." },
+  { date: "September 2025", type: "Work", title: "Celsius Brand Ambassador",
+    text: "Brand Ambassador for Celsius from September 2025 to September 2026.",
+    image: "images/celsius.jpg", alt: "Beau Rowland in a Celsius T-shirt holding a can in front of a neon Celsius sign" },
   { date: "May 2026", type: "Work", title: "European School of Brussels II",
     text: "Technician at the European School of Brussels II." },
   { date: "July 2026", type: "Engineering", title: "Autonomous robot",
@@ -21,6 +35,8 @@ const entries = [
   { date: "October 2026", type: "Sport", title: "Dublin Marathon",
     text: "Ran the Dublin Marathon in under four hours and raised €3,500 for Pieta House.",
     image: "images/marathon.jpg", alt: "Two people after the Dublin Marathon, one wearing a finisher's medal" },
+  { date: "October 2026", type: "Work", title: "Celsius University Ambassador",
+    text: "University Ambassador for Celsius from October 2026 to present." },
   { date: "Now", type: "Engineering", title: "Guinness-pouring robot",
     text: "I am building a robot designed to pour a pint of Guinness." },
   { date: "Now", type: "Finance", title: "Rare earth metals paper",
@@ -75,6 +91,7 @@ function createEntry(entry, index) {
     const image = element("img");
     image.src = entry.image;
     image.alt = entry.alt || "";
+    if (entry.tall) image.className = "tall";
     image.draggable = false;
     inner.append(image);
   }

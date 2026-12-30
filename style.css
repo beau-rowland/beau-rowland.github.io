@@ -131,7 +131,9 @@ h2 {
   gap: 2rem;
   align-items: center;
 }
+.writing li + li { margin-top: 2rem; }
 .writing-image { aspect-ratio: 16 / 9; background: var(--panel); }
+.writing-image.text { padding: 1rem; font-size: 1.5rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.02em; }
 .writing a { font-size: 1.375rem; font-weight: 700; line-height: 1.3; }
 
 .contact { display: flex; flex-wrap: wrap; gap: 0.5rem 3rem; font-size: 1.375rem; }
@@ -157,6 +159,14 @@ dialog.has-image .dialog-content { display: grid; grid-template-columns: 1fr 1fr
 .dialog-body p + p { margin-top: 1.5rem; }
 .dialog-body h2 { margin-bottom: 0.5rem; }
 .dialog-body button { margin-top: 2.5rem; padding: 0.625rem 1.25rem; background: var(--ink); color: var(--panel); }
+
+/* Article */
+
+.article { padding: 3rem var(--gutter) 6rem; }
+.article h1 { max-width: 48rem; font-size: clamp(2.5rem, 6vw, 4.5rem); }
+.byline { margin-top: 2rem; font-size: 1.375rem; }
+.article-text { max-width: 40rem; margin-top: 3.5rem; line-height: 1.65; }
+.article-text p + p { margin-top: 1.5rem; }
 
 /* Timeline */
 
@@ -232,6 +242,7 @@ dialog.has-image .dialog-content { display: grid; grid-template-columns: 1fr 1fr
 .entry.open .entry-detail { grid-template-rows: 1fr; visibility: visible; }
 .entry-detail > div { min-height: 0; overflow: hidden; }
 .entry-detail img { height: auto; aspect-ratio: 4 / 3; }
+.entry-detail img.tall { aspect-ratio: 3 / 4; }
 .entry-detail p { padding: 0 1.25rem 1.25rem; font-size: 1rem; }
 .entry-detail img + p { padding-top: 1.25rem; }
 
@@ -248,10 +259,14 @@ dialog.has-image .dialog-content { display: grid; grid-template-columns: 1fr 1fr
   .projects { grid-template-columns: 1fr; }
   .tile-panel, .projects li:first-child .tile-panel { flex: none; height: auto; min-height: 0; aspect-ratio: 4 / 3; }
   .writing li { grid-template-columns: 1fr; gap: 0.5rem; }
+  .writing li + li { margin-top: 2.5rem; }
   .writing-image { margin-bottom: 0.5rem; }
   dialog.has-image .dialog-content { grid-template-columns: 1fr; }
   .dialog-image { aspect-ratio: 4 / 3; }
   .dialog-body { padding: 1.5rem; }
+
+  .article { padding: 2rem var(--gutter) 4rem; }
+  .article-text { margin-top: 2.5rem; }
 
   .timeline-intro { padding: 2rem var(--gutter); }
   .filters { margin-top: 1.5rem; }
